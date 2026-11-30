@@ -27,7 +27,7 @@ export async function listOwnedInboxTasks(
 
   const page = await database.inboxTask.findMany({
     where: { userId },
-    orderBy: [{ createdAt: 'asc' }, { id: 'desc' }],
+    orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
     ...(cursor ? { cursor: { id: cursor }, skip: 1 } : {}),
     take: limit + 1,
   });

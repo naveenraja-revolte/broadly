@@ -70,8 +70,16 @@ export async function renameOwnedBoardList(
     return null;
   }
 
+  const list = await database.list.findFirst({
+    where: { id: listId, boardId },
+  });
+
+  if (!list) {
+    return null;
+  }
+
   const result = await database.list.updateMany({
-    where: { id: listId },
+    where: { id: listId, boardId },
     data: { name },
   });
 

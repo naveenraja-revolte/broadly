@@ -17,7 +17,7 @@ export async function listOwnedBoards(
   const results = await database.board.findMany({
     where: { ownerId },
     orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
-    take: limit,
+    take: limit + 1,
     ...(cursor ? { cursor: { id: cursor }, skip: 1 } : {}),
   });
   const hasMore = results.length > limit;

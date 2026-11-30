@@ -53,7 +53,7 @@ export async function createSession(userId: string): Promise<string> {
     data: {
       userId,
       tokenHash: hashSessionToken(token),
-      expiresAt: new Date(Date.now() + SESSION_TTL_SECONDS),
+      expiresAt: new Date(Date.now() + SESSION_TTL_SECONDS * 1000),
     },
   });
 

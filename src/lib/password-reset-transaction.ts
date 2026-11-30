@@ -30,6 +30,7 @@ export async function consumePasswordResetToken(
     where: { id: resetToken.userId },
     data: { passwordHash },
   });
+  await transaction.session.deleteMany({ where: { userId: resetToken.userId } });
   await transaction.passwordResetToken.deleteMany({ where: { userId: resetToken.userId } });
 
   return true;

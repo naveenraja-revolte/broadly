@@ -127,6 +127,7 @@ export async function moveOwnedInboxTask(
 
     const card = await createCardInOwnedList(transaction, userId, boardId, listId, {
       title: task.title,
+      description: task.description,
     });
 
     if (!card) {

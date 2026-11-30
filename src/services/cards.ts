@@ -84,7 +84,7 @@ export async function createCardInOwnedList(
 
   const lastCard = await database.card.findFirst({
     where: { listId },
-    orderBy: { position: 'asc' },
+    orderBy: { position: 'desc' },
     select: { position: true },
   });
 

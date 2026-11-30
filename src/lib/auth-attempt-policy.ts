@@ -11,7 +11,7 @@ export function authAttemptIdentityHash(action: AuthAction, email: string): stri
 }
 
 export function isAuthAttemptAllowed(attemptCount: number): boolean {
-  return attemptCount < AUTH_ATTEMPT_LIMIT;
+  return attemptCount <= AUTH_ATTEMPT_LIMIT;
 }
 
 export function getAuthAttemptRetryAfterSeconds(windowStartedAt: Date, now: Date): number {

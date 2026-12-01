@@ -149,8 +149,8 @@ export function Modal({
     <dialog
       aria-labelledby={titleId}
       className="ui-dialog"
-      onCancel={(event) => {
-        event.preventDefault();
+      onCancel={() => {
+        onOpenChange(false);
       }}
       onClick={(event) => {
         if (event.target === event.currentTarget) onOpenChange(false);

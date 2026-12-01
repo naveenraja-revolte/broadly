@@ -43,7 +43,7 @@ export function DropdownMenu({
     menuRef.current?.querySelector<HTMLButtonElement>('[role="menuitem"]:not(:disabled)')?.focus();
 
     function onPointerDown(event: PointerEvent) {
-      if (rootRef.current?.contains(event.target as Node)) setOpen(false);
+      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
     }
 
     document.addEventListener('pointerdown', onPointerDown);

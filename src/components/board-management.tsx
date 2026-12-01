@@ -1336,7 +1336,7 @@ function BoardEditorDialog({
         if (!savingRef.current) onOpenChange(open);
       }}
       open={isOpen}
-      title={isEditing ? 'Edit board' : 'Create a board'}
+      title={isEditing ? 'Edit board details' : 'Create a board'}
     >
       {isOpen ? (
         <BoardEditorForm

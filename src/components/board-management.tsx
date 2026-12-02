@@ -1459,7 +1459,6 @@ function BoardEditorForm({
       <Textarea
         error={descriptionError}
         hint={`${description.length}/${BOARD_DESCRIPTION_MAX_LENGTH} characters`}
-        key={description}
         label="Description"
         maxLength={BOARD_DESCRIPTION_MAX_LENGTH}
         name="description"

@@ -1926,8 +1926,7 @@ button {
   }
 
   .auth-board-art,
-  .auth-story-footer,
-  .auth-forgot-password {
+  .auth-story-footer {
     display: none;
   }
 

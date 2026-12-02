@@ -72,7 +72,7 @@ export async function PATCH(
     const card = await updateOwnedListCard(prisma, user.id, boardId, listId, cardId, {
       ...cardFields,
       ...(dueDate !== undefined
-        ? { dueDate: dueDate ? new Date(`${dueDate}T00:00:00`) : null }
+        ? { dueDate: dueDate ? new Date(`${dueDate}T00:00:00.000Z`) : null }
         : {}),
     });
 

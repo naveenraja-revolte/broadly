@@ -71,7 +71,7 @@ export async function renameOwnedBoardList(
   }
 
   const result = await database.list.updateMany({
-    where: { id: listId },
+    where: { id: listId, boardId },
     data: { name },
   });
 
